@@ -10,7 +10,7 @@ locals {
   addon = {
     name = "thanos"
 
-    helm_chart_version = "17.3.1"
+    helm_chart_version = "18.0.1" # 0.42.5
     helm_repo_url      = "ghcr.io/lablabs/bitnami-helm-charts"
   }
 
